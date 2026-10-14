@@ -42,35 +42,9 @@ Um einen bestehenden Menüpunkt für **Empfohlene Kontakte** zu bearbeiten:
 
 ## Formularfelder
 
-### Listenlayouts-Tab
-
-Die Optionen für Listenlayouts steuern das Erscheinungsbild des Listenlayouts.
-
-![Menüpunkt Empfohlene Kontakte Listenlayouts-Tab](../../../../de/images/menu-items/contacts/featured-contacts/02-contacts-featured-contacts-list-layouts-tab.png)
-
-- **Filterfeld** Zeigt oder verbirgt den Listenfilter.
-- **Anzeigeauswahl** Zeigt oder verbirgt die Anzahl der Elemente, die in der Liste angezeigt werden.
-  - Wenn mehr Elemente vorhanden sind als diese Anzahl, können Sie die Seitennavigations-Schaltflächen (Start, Zurück, Weiter, Ende und Seitenzahlen) verwenden, um zwischen den Seiten zu navigieren. Hinweis: Wenn Sie viele Elemente haben, kann es hilfreich sein, die Filteroptionen zu verwenden, die sich über den Spaltenüberschriften befinden, um die angezeigten Elemente zu begrenzen.
-- **Tabellenüberschriften** Zeigt oder verbirgt die Tabellenüberschriften der Liste.
-- **Position** Zeigt oder verbirgt eine Spalte für Positionen in der Liste der Kontakte.
-- **E-Mail** Zeigt oder verbirgt die E-Mail-Adresse.
-- **Telefon** Zeigt oder verbirgt die Telefonnummer.
-- **Mobil** Zeigt oder verbirgt die Mobilnummer.
-- **Fax** Zeigt oder verbirgt die Faxnummer.
-- **Stadt oder Vorort** Zeigt oder verbirgt die Stadt- oder Vorortanzeige.
-- **Bundesland oder Landkreis** Zeigt oder verbirgt die Anzeige für Bundesland oder Landkreis.
-- **Land** Zeigt oder verbirgt die Länderanzeige.
-- **Seitennummerierung** Zeigt oder verbirgt die Unterstützung für die Seitennummerierung. Die Seitennummerierung stellt Links am Seitenende bereit, mit denen der Benutzer zu weiteren Seiten navigieren kann. Diese werden benötigt, wenn die aufgelisteten Elemente nicht auf eine Seite passen.
-    Die folgenden Optionen sind verfügbar:
-    - *Global verwenden* Verwendet den Standardwert aus den Komponenteneinstellungen.
-    - *Auto* Seitennummerierung wird bei Bedarf angezeigt.
-    - *Anzeigen* Seitennummerierung wird bei Bedarf angezeigt.
-    - *Ausblenden* Seitennummerierung wird nicht angezeigt. Hinweis: In diesem Fall können Benutzer nicht zu weiteren Seiten navigieren.
-- **Seitennummerierungszusammenfassung** Zeigt oder verbirgt die aktuelle Seitenzahl und die Gesamtseiten (z. B. "Seite 1 von 2") am Seitenende. Global verwenden verwendet den Standardwert aus den Komponenteneinstellungen.
-
 ### Formular-Tab
 
-![Menüpunkt Empfohlene Kontakte Formular-Tab](../../../../de/images/menu-items/contacts/featured-contacts/03-featured-contacts-form-tab.png)
+![Menüpunkt Empfohlene Kontakte Formular-Tab](../../../../de/images/menu-items/contacts/featured-contacts/02-form-tab.png)
 
 - **Tags** Zeigt oder verbirgt die *Tags* des Kontakts.
 - **Kontaktinformationen** Zeigt oder verbirgt die *Kontaktinformationen* des Kontakts.
@@ -85,7 +59,7 @@ Die Optionen für Listenlayouts steuern das Erscheinungsbild des Listenlayouts.
 
 Die E-Mail-Optionen steuern das Erscheinungsbild des *Kontaktformulars* eines Kontakts, falls aktiviert.
 
-![Menüpunkt Empfohlene Kontakte E-Mail-Optionen-Tab](../../../../de/images/menu-items/contacts/featured-contacts/04-featured-contacts-mail-options-tab.png)
+![Menüpunkt Empfohlene Kontakte E-Mail-Optionen-Tab](../../../../de/images/menu-items/contacts/featured-contacts/03-mail-options-tab.png)
 
 - **Kontaktformular** Zeigt oder verbirgt das *Kontaktformular* des Kontakts.
 - **Kopie an Absender senden** Zeigt oder verbirgt ein Kontrollkästchen, um dem Absender zu ermöglichen, sich eine Kopie der E-Mail zu senden.

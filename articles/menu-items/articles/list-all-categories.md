@@ -84,34 +84,11 @@ Die Blog-Layout-Optionen steuern das Erscheinungsbild, wenn das Herunterklicken 
 
 Das Blog-Layout-Formular hat ein anderes Layout als das im Abschnitt „Allgemeine Elemente“, aber die Felder sind ähnlich.
 
-### Listen-Layouts-Tab
-
-Die Optionen steuern das Erscheinungsbild der Seite beim Herunterklicken, wenn diese als Kategorienliste angezeigt wird.
-
-![Menüpunkt Beiträge Alle Kategorien Listen-Layouts-Tab](../../../../de/images/menu-items/articles/list-all-categories/03-articles-list-all-categories-list-layouts-tab.png)
-
-- **Anzeigeoption auswählen** Zeigt die Steuerung „Anzahl anzeigen“ an, mit der der Benutzer die Anzahl der anzuzeigenden Artikel auswählen kann.
-- **Filterfeld** Zeigt ein Textfeld im Frontend an, in dem ein Benutzer die Artikel filtern kann. Optionen im Backend-Menüpunkt bearbeiten.
-  - *Verbergen* Kein Filterfeld anzeigen.
-  - *Titel* Nach Artikel-Titel filtern.
-  - *Autor* Nach Autorennamen filtern.
-  - *Aufrufe* Nach der Anzahl der Artikelaufrufe filtern.
-- **Tabellenüberschriften** Zeigt eine Überschrift in der Artikelliste im Frontend an.
-- **Datum** Zeigt ein Datum in der Liste an.
-  - *Verbergen* Kein Datum anzeigen.
-  - *Erstellt* Das Erstellungsdatum anzeigen.
-  - *Geändert* Das Datum der letzten Änderung anzeigen.
-  - *Veröffentlicht* Das Veröffentlichungsdatum anzeigen.
-- **Datumsformat** Optionale Formatzeichenfolge, um das Datumsformat zu steuern.
-- **Aufrufe** Zeigt die Anzahl der Aufrufe der Artikel an.
-- **Autor** Zeigt den Namen des Autors an.
-- **Anzahl der Artikel in der Liste** Anzahl der in der Liste angezeigten Artikel.
-
 ### Gemeinsame Optionen-Tab
 
 Die gemeinsamen Optionen gelten für Blog, Liste und Hervorgehobene Artikel, es sei denn, sie werden durch die Menüeinstellungen geändert.
 
-![Menüpunkt Beiträge Alle Kategorien Gemeinsame Optionen-Tab](../../../../de/images/menu-items/articles/list-all-categories/04-articles-list-all-categories-shared-tab.png)
+![Menüpunkt Beiträge Alle Kategorien Gemeinsame Optionen-Tab](../../../../de/images/menu-items/articles/list-all-categories/03-shared-tab.png)
 
 - **Seitennummerierung** Die Seitennummerierung bietet Links am unteren Rand der Seite, mit denen der Benutzer zu weiteren Seiten navigieren kann. Diese sind erforderlich, wenn die Artikel nicht auf eine Seite passen.
   - *Verbergen: Seitennummerierungs-Links nicht anzeigen. Hinweis* Benutzer können nicht zu weiteren Seiten navigieren.

@@ -24,7 +24,7 @@ Der Symbolleistensatz 2 bietet eine Reihe von Schaltflächen wie unten
 dargestellt. Der Satz ist standardmäßig der öffentlichen Benutzergruppe
 zugewiesen.
 
-![TinyMCE-Symbolleistensatz 2](../../../en/images/editors/editors/01-set-2.png)
+![TinyMCE-Symbolleistensatz 2](../../../de/images/editors/editors/01-set-2.png)
 
 - Mit den Schaltflächen kann Text fett, unterstrichen oder durchgestrichen formatiert werden.
 - Rückgängig und Wiederholen.
@@ -41,7 +41,7 @@ Der Symbolleistensatz 1 bietet zwei Reihen von Schaltflächen wie unten
 dargestellt. Der Satz ist standardmäßig der Manager- und der registrierten
 Benutzergruppe zugewiesen.
 
-![TinyMCE-Symbolleistensatz 1](../../../en/images/editors/editors/02-set-1.png)
+![TinyMCE-Symbolleistensatz 1](../../../de/images/editors/editors/02-set-1.png)
 
 Diese Option bietet alle im obigen Symbolleistensatz 2 dokumentierten
 Schaltflächen. Zusätzlich sind die folgenden Optionen verfügbar.
@@ -54,7 +54,7 @@ Schaltflächen. Zusätzlich sind die folgenden Optionen verfügbar.
 Beitrag: Das Beispiel zeigt, wie einfach ein Link zu einem beliebigen Beitrag auf
 der aktuellen Website erstellt werden kann.
 
-![Modaler TinyMCE-Linkauswahldialog](../../../en/images/editors/editors/03-link-button.png)
+![Modaler TinyMCE-Linkauswahldialog](../../../de/images/editors/editors/03-link-button.png)
 
 So erstellst du einen Link zum gewünschten Beitrag:
 
@@ -73,7 +73,7 @@ Seitenumbruch einfügen. Ein Seitenumbruch ermöglicht die Seitennavigation, wen
 Beitrag in einem Layout angezeigt wird. Dies ist für lange Beiträge nützlich. Wenn diese
 Schaltfläche gedrückt wird, wird ein Fenster wie unten dargestellt angezeigt:
 
-![TinyMCE-Formular für Seitenumbruch](../../../en/images/editors/editors/04-pagebreak-button.png)
+![TinyMCE-Formular für Seitenumbruch](../../../de/images/editors/editors/04-pagebreak-button.png)
 
 - **Seitentitel**. Gib den Titel ein, der für die neue Seite angezeigt werden soll (zum
   Beispiel „Seite 2“).
@@ -137,7 +137,7 @@ Das Symbolleisten-Set 0 bietet die umfangreichsten Bearbeitungsoptionen, wie unt
 Das Set ist standardmäßig der Benutzergruppe Administrator, Editor und
 Super Users zugewiesen.
 
-![TinyMCE-Datensatz 0](../../../en/images/editors/editors/05-set-0.png)
+![TinyMCE-Datensatz 0](../../../de/images/editors/editors/05-set-0.png)
 
 Diese Option bietet alle oben im Abschnitt zur Symbolleiste von Set 1 dokumentierten Schaltflächen.
 Zusätzlich stehen die folgenden Optionen zur Verfügung.
@@ -212,7 +212,7 @@ Der „Editor – CodeMirror“ wurde entwickelt, um die Eingabe von HTML-Code
 in einem Beitrag oder einer Beschreibung zu erleichtern. CodeMirror unterstützt Syntaxhervorhebung
 und automatische Vervollständigung, wie in diesem Screenshot dargestellt.
 
-![CodeMirror-Bearbeitungsformular](../../../en/images/editors/editors/06-codemirror.png)
+![CodeMirror-Bearbeitungsformular](../../../de/images/editors/editors/06-codemirror.png)
 
 - Die unten im Bearbeitungsfenster angezeigten Schaltflächen ermöglichen den Zugriff auf die Verknüpfung mit beliebigen
   Elementen der Website.

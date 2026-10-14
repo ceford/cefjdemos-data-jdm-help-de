@@ -57,37 +57,11 @@ Die Optionen für Kategorien steuern, wie die Kategorieninformationen im Layout 
 - **Unterkategorien-Beschreibungen** Zeigt oder verbirgt die Beschreibungen der Unterkategorien.
 - **Anzahl der Kontakte in der Kategorie** Zeigt oder verbirgt die Anzahl der Kontakte in einer Kategorie.
 
-### Listenlayouts-Tab
-
-Die Listenlayout-Optionen steuern das Erscheinungsbild des Listenlayouts.
-
-![Menüpunkt Kontakte: Alle Kategorien-Baum Listenlayouts-Tab](../../../../de/images/menu-items/contacts/list-all-contact-categories/03-contacts-list-all-categories-tree-list-layouts-tab.png)
-
-- **Filterfeld** Zeigt oder verbirgt ein Filterfeld für die Liste.
-- **Anzeigeauswahl** Zeigt oder verbirgt die Steuerung für die Anzahl der Elemente, die in der Liste angezeigt werden sollen.
-    Wenn mehr Elemente vorhanden sind als diese Anzahl, können Sie die Seitennavigations-Schaltflächen (Start, Zurück, Weiter, Ende und Seitenzahlen) verwenden, um zwischen den Seiten zu navigieren. Hinweis: Wenn Sie viele Elemente haben, kann es hilfreich sein, die Filteroptionen zu verwenden, die sich über den Spaltenüberschriften befinden, um die angezeigten Elemente zu begrenzen.
-- **Tabellenüberschriften** Zeigt oder verbirgt Tabellenüberschriften über einer Liste.
-- **Position** Zeigt oder verbirgt die aktuelle Position des Kontakts.
-- **E-Mail** Zeigt oder verbirgt die E-Mail-Adresse des Kontakts.
-- **Telefon** Zeigt oder verbirgt die Telefonnummer des Kontakts.
-- **Mobil** Zeigt oder verbirgt die Mobilnummer des Kontakts.
-- **Fax** Zeigt oder verbirgt die Faxnummer des Kontakts.
-- **Stadt oder Vorort** Zeigt oder verbirgt die Stadt oder den Vorort.
-- **Bundesland oder Landkreis** Zeigt oder verbirgt das Bundesland oder den Landkreis.
-- **Land** Zeigt oder verbirgt das Land.
-- **Seitennummerierung** Zeigt oder verbirgt die Unterstützung für Seitennummerierung. Die Seitennummerierung stellt Links am Seitenende bereit, mit denen der Benutzer zu weiteren Seiten navigieren kann. Diese werden benötigt, wenn die aufgelisteten Elemente nicht auf eine Seite passen.
-    Die folgenden Optionen sind verfügbar:
-    - *Global verwenden* Verwendet den Standardwert aus den Komponenteneinstellungen.
-    - *Auto* Seitennummerierung wird bei Bedarf angezeigt.
-    - *Anzeigen* Seitennummerierung wird bei Bedarf angezeigt.
-    - *Ausblenden* Seitennummerierung wird nicht angezeigt. Hinweis: In diesem Fall können Benutzer nicht zu weiteren Seiten navigieren.
-- **Seitenergebnisse** Zeigt oder verbirgt die aktuelle Seitenzahl und die Gesamtseiten (z. B. "Seite 1 von 2") am Seitenende.
-
 ### Kontaktanzeige-Optionen-Tab
 
 Die Kontaktanzeige-Optionen steuern das Erscheinungsbild des Listenlayouts.
 
-![Menüpunkt Kontakte: Alle Kategorien-Baum Kontaktanzeige-Optionen-Tab](../../../../de/images/menu-items/contacts/list-all-contact-categories/04-contacts-list-all-categories-tree-contact-display-options.png)
+![Menüpunkt Kontakte: Alle Kategorien-Baum Kontaktanzeige-Optionen-Tab](../../../../de/images/menu-items/contacts/list-all-contact-categories/03-contact-display-options.png)
 
 - **Kontakts-Kategorie** Zeigt oder verbirgt die Anzeige der Kontakts-Kategorie.
     - *Global verwenden* Verwendet den Standardwert aus den Kontakteinstellungen.
@@ -119,7 +93,7 @@ Die Kontaktanzeige-Optionen steuern das Erscheinungsbild des Listenlayouts.
 
 ### E-Mail-Optionen-Tab
 
-![Menüpunkt Kontakte: Alle Kategorien-Baum E-Mail-Optionen-Tab](../../../../de/images/menu-items/contacts/list-all-contact-categories/05-contacts-list-all-categories-tree-mail-options-tab.png)
+![Menüpunkt Kontakte: Alle Kategorien-Baum E-Mail-Optionen-Tab](../../../../de/images/menu-items/contacts/list-all-contact-categories/04-mail-options-tab.png)
 
 - **Kontaktformular** Zeigt oder verbirgt das *Kontaktformular* des Kontakts.
 - **Kopie an Ab

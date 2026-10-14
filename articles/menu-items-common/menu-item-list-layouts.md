@@ -113,3 +113,20 @@ Die Parameter für das Listenlayout variieren je nach Komponente. Die folgenden 
   - *Automatisch* Seitennavigations-Links werden bei Bedarf angezeigt.
   - *Anzeigen* Seitennavigations-Links werden bei Bedarf angezeigt.
   - *Ausblenden
+
+### Tags-Listen-Layouts
+
+![Menüpunkt-Typ: Liste aller News-Feed-Kategorien](../../../de/images/menu-items-common/menu-item-list-layouts/03-news-feeds-list-layouts-tab.png)
+
+- **Elementbild** Das Bild für jedes Element anzeigen oder ausblenden.
+- **Elementbeschreibung** Die Beschreibung für jedes Element in der Liste anzeigen oder ausblenden. Die Länge kann mit der Option „Maximale Zeichenanzahl“ begrenzt werden.
+- **Maximale Zeichenanzahl** Die maximale Anzahl der Zeichen, die aus der Beschreibung jedes Tags angezeigt werden.
+- **Filterfeld** Das Filterfeld anzeigen oder ausblenden. In dieses Textfeld kann ein Benutzer einen Suchbegriff eingeben, um die in der Liste angezeigten Beiträge zu filtern.
+- **Tabellenüberschriften** Die Tabellenüberschriften anzeigen oder ausblenden.
+- **Anzeigenauswahl** Das Steuerelement anzeigen oder ausblenden, mit dem der Benutzer die Anzahl der in der Liste angezeigten Elemente auswählen kann.
+- **Anzahl der aufzulistenden Elemente** Die Anzahl der markierten Elemente, die auf einer Seite aufgelistet werden.
+- **Seitennummerierung** Die Seitennummerierung am unteren Seitenrand anzeigen oder ausblenden, mit der der Benutzer zu weiteren Seiten navigieren kann.
+- **Zusammenfassung der Seitennummerierung** Die aktuelle Seitennummer und die Gesamtzahl der Seiten (z. B. *Seite 1 von 2*) am unteren Rand jeder Seite anzeigen oder ausblenden.
+- **Datum** Ein Datum in der Liste anzeigen oder ausblenden.
+- **Datumsformat** Eine optionale Formatzeichenfolge zur Steuerung des Datumsformats (falls das Datum angezeigt wird). Bleibt das Feld leer, wird das Format DATE_FORMAT_LC1 aus der Sprachdatei verwendet (z. B. `D M Y` für *31. Dezember 2012* oder `m-d-y` für *12-31-12*).
+
