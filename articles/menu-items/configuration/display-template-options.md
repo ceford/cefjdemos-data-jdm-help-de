@@ -42,4 +42,5 @@ Um einen bestehenden Menüpunkt für die Anzeige von Template-Optionen zu bearbe
 
 ## Frontend-Screenshot
 
-![Frontend-Formular für Template-Optionen anzeigen](../../../../en/images/menu-items/configuration/display-template-options/02-frontend.png)
+![Frontend-Formular für Template-Optionen anzeigen](../../../../de/images/menu-items/configuration/display-template-options/02-frontend.png)
+

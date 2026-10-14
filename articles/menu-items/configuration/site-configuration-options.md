@@ -40,4 +40,5 @@ Um einen bestehenden Menüpunkt für *Website-Konfigurationsoptionen* zu bearbei
 
 ## Frontend-Screenshot
 
-![Frontend-Formular für Website-Konfigurationsoptionen](../../../../en/images/menu-items/configuration/site-configuration-options/02-site-configuration-options-frontend.png)
+![Frontend-Formular für Website-Konfigurationsoptionen](../../../../de/images/menu-items/configuration/site-configuration-options/02-site-configuration-options-frontend.png)
+

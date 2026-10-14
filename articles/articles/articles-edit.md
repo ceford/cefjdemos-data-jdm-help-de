@@ -72,7 +72,7 @@ Oder in Benutzerartikeln:
 
 **Hinweis:** Diese Registerkarte kann in den *Beiträgeoptionen* von einem Benutzer mit Administratorrechten ausgeblendet werden. Sie ermöglicht die Anzeige von Bildern und Links in Beiträgen unter Verwendung standardisierter Layouts.
 
-![Beiträge bearbeiten: Bilder und Links-Registerkarte](../../../de/images/articles/articles-edit/02-images-tab.png)
+![Beiträge bearbeiten: Bilder und Links-Registerkarte](../../../de/images/articles/articles-edit/02-images-and-links-tab.png)
 
 #### Einleitungsbild
 
@@ -171,7 +171,7 @@ Dieser Abschnitt zeigt die benutzerdefinierten Felder, die für diesen Beiträge
 
 **Hinweis:** Dies kann von einem Benutzer mit Administratorrechten in den *Beiträgeoptionen* ausgeblendet werden.
 
-![Bearbeitungsbildschirm konfigurieren](../../../de/images/articles/articles-edit/05-editor-tab.png)
+![Bearbeitungsbildschirm konfigurieren](../../../de/images/articles/articles-edit/05-configure-edit-screen-tab.png)
 
 - **Veröffentlichungsoptionen** Wenn Ausblenden, wird die Veröffentlichungs-Registerkarte im Backend nicht angezeigt. Dies bedeutet, dass Backend-Benutzer die Felder in dieser Registerkarte nicht bearbeiten können. Diese Felder werden immer auf ihre Standardwerte gesetzt.
 - **Beitragseinstellungen anzeigen** Wenn Ausblenden, wird die Beiträgeoptionen-Registerkarte im Backend nicht angezeigt. Dies bedeutet, dass Backend-Benutzer die Felder in dieser Registerkarte nicht bearbeiten können.

@@ -1,298 +1,235 @@
 <!--
 {
-  "source": "https://docs.joomla.org/Help4.x:Editors",
-  "title": "Editoren: Einführung",
-  "description": "", 
-  "author": ""
+    "source": "https://docs.joomla.org/Help4.x:Editors",
+    "title": "Editoren: Einf\u00fchrung",
+    "description": " ",
+    "author": ""
 }
 -->
 
 ## TinyMCE
 
-TinyMCE ist der Standard-Editor für Frontend- und Backend-Benutzer. Der
-Editor ermöglicht Benutzern bei der Bearbeitung von Inhalten eine
-vertraute Textverarbeitungsoberfläche zu verwenden.
+TinyMCE ist der Standardeditor für Frontend- und Backend-Benutzer. Der
+Editor bietet Benutzern beim Bearbeiten von Inhalten eine vertraute
+Textverarbeitungsoberfläche.
 
-TinyMCE kann mit 3 unterschiedlichen Sätzen von Werkzeugleisten-Buttons
-im Plugin Editor - TinyMCE
-konfiguriert werden.
+TinyMCE kann mit 3 verschiedenen Sätzen von Symbolleisten-Schaltflächen
+konfiguriert werden. Dies wird im Plugin „Editor - TinyMCE“ festgelegt.
 
-### Werkzeugleisten
+### Symbolleisten
 
-#### Einfache Voreinstellung
+#### Einfaches Preset
 
-Die Werkzeugleiste 'Set 2' stellt eine Button-Reihe wie unten angezeigt
-bereit. Das Set ist als Standard der
-Benutzergruppe
-'Public' zugewiesen.
+Der Symbolleistensatz 2 bietet eine Reihe von Schaltflächen wie unten
+dargestellt. Der Satz ist standardmäßig der öffentlichen Benutzergruppe
+zugewiesen.
 
-<img
-src="https://docs.joomla.org/images/thumb/5/52/Help-4x-editor-tinymce-simple-en.png/600px-Help-4x-editor-tinymce-simple-en.png"
-decoding="async"
-srcset="https://docs.joomla.org/images/thumb/5/52/Help-4x-editor-tinymce-simple-en.png/900px-Help-4x-editor-tinymce-simple-en.png 1.5x, https://docs.joomla.org/images/thumb/5/52/Help-4x-editor-tinymce-simple-en.png/1200px-Help-4x-editor-tinymce-simple-en.png 2x"
-data-file-width="1451" data-file-height="80" width="600" height="33"
-alt="editor tinymce simple" />
+![TinyMCE-Symbolleistensatz 2](../../../en/images/editors/editors/01-set-2.png)
 
-- Die Buttons ändern Text in: Fett, Unterstrichen oder Durchgestrichen.
+- Mit den Schaltflächen kann Text fett, unterstrichen oder durchgestrichen formatiert werden.
 - Rückgängig und Wiederholen.
-- Aufzählungs-Liste, Nummerierte Liste.
-- Als Text einfügen. Oft sind in kopierten und eingesetzten Texten aus
-  PDF-Dateien, Text-Dokumenten oder Web-Seiten unnötige und unerwünschte
-  Formatierungs-Informationen enthalten. 'Als Text einfügen' entfernt
-  alle Formatierungen des Textes.
+- Ungeordnete Liste, geordnete Liste.
+- Als Text einfügen: Beim Kopieren und Einfügen von Text aus anderen Quellen,
+  z. B. PDF-Dateien, Textdokumenten oder Webseiten, enthält der ausgewählte Text
+  häufig Formatierungsinformationen, die nicht benötigt oder gewünscht werden. Durch
+  die Verwendung von „Als Text einfügen“ werden alle Formatierungen aus dem Text
+  entfernt.
 
-#### Mittlere Voreinstellung
+#### Mittleres Preset
 
-Die Werkzeugleiste 'Set 1' stellt zwei Button-Reihen wie unten angezeigt
-bereit. Das Set ist als Standard den
-Benutzergruppen
-'Manager' und 'Registriert' zugewiesen.
+Der Symbolleistensatz 1 bietet zwei Reihen von Schaltflächen wie unten
+dargestellt. Der Satz ist standardmäßig der Manager- und der registrierten
+Benutzergruppe zugewiesen.
 
-<img
-src="https://docs.joomla.org/images/thumb/b/bb/Help-4x-editor-tinymce-advanced-de.png/800px-Help-4x-editor-tinymce-advanced-de.png"
-decoding="async"
-srcset="https://docs.joomla.org/images/thumb/b/bb/Help-4x-editor-tinymce-advanced-de.png/1200px-Help-4x-editor-tinymce-advanced-de.png 1.5x, https://docs.joomla.org/images/thumb/b/bb/Help-4x-editor-tinymce-advanced-de.png/1600px-Help-4x-editor-tinymce-advanced-de.png 2x"
-data-file-width="1975" data-file-height="236" width="800" height="96"
-alt="editor tinymce advanced" />
+![TinyMCE-Symbolleistensatz 1](../../../en/images/editors/editors/02-set-1.png)
 
-Diese Voreinstellung stellt die gleichen Buttons wie in der
-Voreinstellungen 2 Werkzeugleiste oben zur Verfügung. Zusätzlich sind
-folgende Optionen verfügbar.
+Diese Option bietet alle im obigen Symbolleistensatz 2 dokumentierten
+Schaltflächen. Zusätzlich sind die folgenden Optionen verfügbar.
 
-#### Obere Reihe
+#### Mittel: Obere Reihe
 
-- CMS Inhalt: Die Dropdown-Liste ermöglicht Links auf einen Beitrag,
-  Felder, Kontakt, Medien, Menü oder Modul.
+- CMS-Inhalt: Die Dropdown-Liste bietet Zugriff auf die Verknüpfung mit einem Beitrag,
+  Kontakt, Feld, Medium, Menü oder Modul.
 
-Beitrag: Das Beispiel zeigt, wie ein Link auf einen anderen Beitrag der
-Seite erzeugt wird.
+Beitrag: Das Beispiel zeigt, wie einfach ein Link zu einem beliebigen Beitrag auf
+der aktuellen Website erstellt werden kann.
 
-<img
-src="https://docs.joomla.org/images/thumb/8/8e/Help-4x-article-quick-link-button-de.png/600px-Help-4x-article-quick-link-button-de.png"
-decoding="async"
-srcset="https://docs.joomla.org/images/thumb/8/8e/Help-4x-article-quick-link-button-de.png/900px-Help-4x-article-quick-link-button-de.png 1.5x, https://docs.joomla.org/images/thumb/8/8e/Help-4x-article-quick-link-button-de.png/1200px-Help-4x-article-quick-link-button-de.png 2x"
-data-file-width="2303" data-file-height="1321" width="600" height="344"
-alt="article quick link button" />
+![Modaler TinyMCE-Linkauswahldialog](../../../en/images/editors/editors/03-link-button.png)
 
-Einen Link zum gewünschten Beitrag erstellen:
+So erstellst du einen Link zum gewünschten Beitrag:
 
-- Den Cursor im Beitrag dort platzieren, wo der verlinkte Beitrag-Titel
-  eingefügt werden soll.
-- Auf den Beitrag-Button klicken, um das Fenster zu öffnen.
-- Im Fenster auf den Titel des gewünschten Beitrages klicken. Man kann
-  'Suche' und 'Filter-Optionen' verwenden, um den gewünschte Beitrag zu
-  finden.
-- Ein Link mit dem Beitrag-Titel wird an der aktuellen Cursor-Position
-  eingefügt.
-- Der Link-Text kann falls nötig geändert werden.
+- Platziere den Cursor an der Stelle im Beitrag, an der der Titel des verknüpften
+  Beitrags eingefügt werden soll.
+- Klicke auf die Schaltfläche „Beitrag“, um das Fenster zu öffnen.
+- Klicke im Fenster auf den Titel, um den gewünschten Beitrag auszuwählen. Du
+  kannst die Suche und die Filter verwenden, um den gewünschten Beitrag zu finden.
+- An der aktuellen Cursorposition wird ein Link mit dem Titel des Beitrags eingefügt.
+- Bei Bedarf kannst du den Linktext bearbeiten.
 
-Andere Einträge wie 'Medien', 'Modul', etc. werden in derselben Weise
-verlinkt.
+Auf dieselbe Weise kannst du andere Elemente wie Medien, Module usw. verknüpfen.
 
-Seitenumbruch: Der Button erlaubt den Seitenumbruch innerhalb eines
-Beitrages. Der Seitenumbruch ermöglicht die Seiten-Navigation, wenn ein
-Beitrag angezeigt wird. Das ist für lange Beiträge hilfreich. Nach Klick
-auf den Button öffnet sich ein Fenster wie unten angezeigt:
+Seitenumbruch: Mit dieser Schaltfläche kannst du innerhalb eines Beitrags einen
+Seitenumbruch einfügen. Ein Seitenumbruch ermöglicht die Seitennavigation, wenn der
+Beitrag in einem Layout angezeigt wird. Dies ist für lange Beiträge nützlich. Wenn diese
+Schaltfläche gedrückt wird, wird ein Fenster wie unten dargestellt angezeigt:
 
-<img
-src="https://docs.joomla.org/images/thumb/7/71/Help-4x-editor-pagebreak-button-de.png/600px-Help-4x-editor-pagebreak-button-de.png"
-decoding="async"
-srcset="https://docs.joomla.org/images/thumb/7/71/Help-4x-editor-pagebreak-button-de.png/900px-Help-4x-editor-pagebreak-button-de.png 1.5x, https://docs.joomla.org/images/thumb/7/71/Help-4x-editor-pagebreak-button-de.png/1200px-Help-4x-editor-pagebreak-button-de.png 2x"
-data-file-width="1542" data-file-height="862" width="600" height="335"
-alt="editor pagebreak button" />
+![TinyMCE-Formular für Seitenumbruch](../../../en/images/editors/editors/04-pagebreak-button.png)
 
-- **Seitentitel**. Den anzuzeigenden Titel für die neue Seite eingeben
-  (zum Beispiel 'Seite 2').
-- **Inhaltsverzeichnis**. Optionales Feld zum Anzeigen des
-  Inhaltsverzeichnisses der Seite. In einem mehrseitigen Beitrag zeigt
-  Joomla das Inhaltsverzeichnis für die Seite, damit der Benutzer jede
-  Seite auswählen kann. Ist das Feld leer, wird der Seiten-Titel
-  verwendet. Ist ein anderer Titel erwünscht, kann er hier eingegeben
-  werden.
-- **Seitenumbruch einfügen**. Auf den Button klicken, um den
-  Seitenumbruch mit den eingegebenen Felder einzufügen. Der
-  Seitenumbruch wird im Beitrag mit einer grau gestrichelter Linie
-  angezeigt. Der Seitenumbruch kann nicht bearbeitet werden. Um ein Feld
-  im Seitenumbruch zu bearbeiten, direkt nach dem Seitenumbruch im
-  Beitrag klicken und die Rückwärts-Taste solange drücken, bis der
-  Seitenumbruch gelöscht ist. Dann einen neuen Seitenumbruch mit den
-  gewünschten Informationen eingeben.
-- Die Konfiguration erfolgt im Schaltfläche -
-  Seitenumbruch-Plugin.
+- **Seitentitel**. Gib den Titel ein, der für die neue Seite angezeigt werden soll (zum
+  Beispiel „Seite 2“).
+- **Alias des Inhaltsverzeichnisses**. Optionales Feld, das im Inhaltsverzeichnis
+  für diese Seite angezeigt wird. Bei einem mehrseitigen Beitrag zeigt Joomla ein
+  „Inhaltsverzeichnis“ für die Seite an, über das der Benutzer jede Seite auswählen kann.
+  Wenn dieses Feld leer bleibt, wird der Seitentitel verwendet. Wenn ein anderer Titel im
+  Inhaltsverzeichnis angezeigt werden soll, gib ihn hier ein.
+- **Seitenumbruch einfügen**. Klicke auf diese Schaltfläche, um den Seitenumbruch mit
+  den eingegebenen Feldern einzufügen. Der Seitenumbruch wird als graue gestrichelte Linie
+  über den gesamten Beitrag angezeigt. Beachte, dass ein Seitenumbruch nicht bearbeitet
+  werden kann. Wenn du ein Feld im Seitenumbruch ändern musst, klicke im Beitrag direkt
+  hinter den Seitenumbruch, drücke die Rücktaste, bis der Seitenumbruch gelöscht ist, und
+  füge anschließend einen neuen Seitenumbruch mit den gewünschten Informationen ein.
+- Die Konfiguration wird im Plugin „Inhalt – Seitenumbruch“ festgelegt.
 
-Weiterlesen: Dieser Button fügt einen 'Weiterlesen'-Umbruch in den
-Beitrag ein. Der Umbruch wird als rot-gepunktete Linie im Beitrag
-angezeigt.
+Weiterlesen: Diese Schaltfläche fügt im Beitrag einen Weiterlesen-Umbruch ein. Dieser
+wird als rote gepunktete Linie über den gesamten Beitrag angezeigt.
 
-- Ein Beitrag mit 'Weiterlesen'-Umbruch wird zunächst nur mit dem Text
-  vor dem Umbruch (dem 'Einleitungstext') zusammen mit dem
-  'Weiterlesen'-Link angezeigt. Wenn der Benutzer auf diesen Link
-  klickt, wird entweder der gesamte Beitrag oder nur der Teil nach
-  'Weiterlesen' angezeigt. Das hängt von der Einstellung des Parameter
-  Einleitungstext
-  für den Beitrag ab.
-- Der 'Weiterlesen'-Umbruch ermöglicht, Platz auf der Seite zu sparen,
-  da nur der Einleitungstext angezeigt wird.
-- Für Umbrüche, die in einem Beitrag angezeigt werden sollen, den Button
-  'Seitenumbruch' verwenden.
+- Wenn ein Beitrag einen Weiterlesen-Umbruch enthält, wird zunächst nur der Text vor dem Umbruch,
+  der als Einführungstext bezeichnet wird, zusammen mit einem Weiterlesen-Link angezeigt. Wenn
+  der Benutzer auf diesen Link klickt, wird entweder der gesamte Beitrag oder nur der Teil nach
+  dem Weiterlesen-Link angezeigt. Dies hängt von der Einstellung der Parameter für den
+  Einführungstext
+  des Beitrags ab.
+- Mit dem Weiterlesen-Umbruch kannst du auf Seiten Platz sparen, indem nur der Einführungstext
+  angezeigt wird.
+- Wenn du Umbrüche für einen Beitrag einfügen möchtest, der in einem Beitragslayout angezeigt
+  wird, verwende die Schaltfläche „Seitenumbruch“.
 
-Die Buttons der Dropdown-Liste 'CMS Inhalt' können in Plugins -
-editors-xtd
-deaktiviert werden.
+Die Schaltflächen in der Dropdown-Liste für CMS-Inhalte können unter
+„Plugins – editors-xtd“ deaktiviert werden.
 
-- Buttons von oben links ändern den Text in: Kursiv. Die nächsten
-  Buttons ändern die Textausrichtung in Linksbündig, Zentriert,
-  Rechtsbündig und Blocksatz.
-- Absatz: Auswahl vorgefertigter Formate für Überschriften,
-  Zeichenformate, Blöcke und so weiter.
-- Einzug verkleinern (nach links) und Einzug vergrößern (nach rechts).
-- 3 Punkte: Anzeigen der zweiten Werkzeugleisten-Reihe.
+- Mit den Schaltflächen oben links kannst du Text kursiv formatieren. Daneben
+  befinden sich Schaltflächen für die Ausrichtung links, rechts, zentriert und im Blocksatz.
+- Formate: Wähle vordefinierte Formate für Überschriften, Inline-Elemente, Blöcke usw. aus.
+- Einzug verringern (nach links verschieben) und Einzug vergrößern (nach rechts einrücken).
+- Drei Punkte: Zweite Symbolleistenreihe anzeigen.
 
-#### Zweite Reihe
+#### Medium: Zweite Zeile
 
-- Link einfügen/bearbeiten: Um einen Link einzufügen oder zu bearbeiten,
-  den verlinkten Text markieren und den Button anklicken. Im
-  Popup-Dialog können Details zum Link eingegeben werden.
-- Link entfernen: Um den Link zu entfernen, den verlinkten Text
-  markieren und den Button anklicken.
-- Textmarke: Eine Textmarke ist ein Lesezeichen innerhalb eines
-  Beitrages, das direkt zum Beitragesteil führt. Mehr
-  erfahren.
-- Quelltext: Ein Popup-Fenster zeigt den HTML-Quelltext, der direkt
-  bearbeitet werden kann.
-- Horizontale Linie einfügen: Um eine horizontale Linie einzufügen, an
-  der gewünschte Beitragsstelle den Button anklicken.
-- Tabelle: Neue Tabelle einfügen, Zeileneigenschaften,
-  Zelleneigenschaften, Neue Zeile davor einfügen, Neue Zeile danach
-  einfügen, Zeile löschen, Neue Spalte davor einfügen, Neue Spalte
-  danach einfügen, Spalte löschen, Zellen aufteilen, Zellen verbinden.
-- Tiefgestellt, Hochgestellt, Sonderzeichen.
-- Vorschau des Textes.
+- Link einfügen/bearbeiten: Um einen Link einzufügen oder zu bearbeiten, wählen Sie den verlinkten Text aus und
+  klicken Sie auf diese Schaltfläche. Ein Popup-Dialog wird angezeigt, in dem Sie Details
+  zum Link eingeben können.
+- Link entfernen: Um einen Link zu entfernen, markieren Sie den verlinkten Text und klicken Sie auf
+  diese Schaltfläche.
+- Anker: Ein Anker ist ein Lesezeichen innerhalb eines Beitrags, über das Sie direkt zu dieser Stelle im Beitrag verlinken können.
+- Quellcode: Ein Popup mit dem HTML-Quellcode wird angezeigt, sodass Sie den HTML-Quellcode bearbeiten können.
+- Horizontale Linie einfügen: Um eine horizontale Linie einzufügen, bewegen Sie den Cursor
+  an die gewünschte Stelle innerhalb des Beitrags und klicken Sie auf diese Schaltfläche.
+- Tabelle: Neue Tabelle einfügen, Eigenschaften der Tabellenzeile, Eigenschaften der Tabellenzelle,
+  Zeile davor einfügen, Zeile danach einfügen, Zeile löschen, Spalte davor einfügen,
+  Spalte danach einfügen, Spalte löschen, Zusammengeführte Tabellenzellen teilen, Tabellenzellen
+  zusammenführen.
+- Tiefgestellt, hochgestellt, Sonderzeichen.
+- Text in einem Popup in der Vorschau anzeigen.
 
 #### Erweiterte Voreinstellung
 
-Die Voreinstellung 'Set 0' stellt die Werkzeugleiste mit den
-umfangreichsten Bearbeitungs-Optionen wie unten angezeigt bereit: Das
-Set ist als Standard den
-Benutzergruppen
-'Administrator', 'Editor' und 'Super Users' zugewiesen.
+Das Symbolleisten-Set 0 bietet die umfangreichsten Bearbeitungsoptionen, wie unten dargestellt.
+Das Set ist standardmäßig der Benutzergruppe Administrator, Editor und
+Super Users zugewiesen.
 
-<img
-src="https://docs.joomla.org/images/thumb/6/60/Help-4x-editor-tinymce-extended-de.png/800px-Help-4x-editor-tinymce-extended-de.png"
-decoding="async"
-srcset="https://docs.joomla.org/images/thumb/6/60/Help-4x-editor-tinymce-extended-de.png/1200px-Help-4x-editor-tinymce-extended-de.png 1.5x, https://docs.joomla.org/images/thumb/6/60/Help-4x-editor-tinymce-extended-de.png/1600px-Help-4x-editor-tinymce-extended-de.png 2x"
-data-file-width="1977" data-file-height="392" width="800" height="159"
-alt="editor tinymce extended" />
+![TinyMCE-Datensatz 0](../../../en/images/editors/editors/05-set-0.png)
 
-Diese Voreinstellung stellt die gleichen Buttons wie in der
-Voreinstellungen 1 Werkzeugleiste oben zur Verfügung. Zusätzlich sind
-folgende Optionen verfügbar:
+Diese Option bietet alle oben im Abschnitt zur Symbolleiste von Set 1 dokumentierten Schaltflächen.
+Zusätzlich stehen die folgenden Optionen zur Verfügung.
 
-#### Obere Reihe
+#### Erweitert: Obere Zeile
 
-- Blöcke: Absatz, Kopfzeilen, Vorformatiert.
-- Schriftarten: Die gewünschte Schrift wählen.
-- Schriftgröße: Die gewünschte Schriftgröße wählen.
-- Suchen und ersetzen.
-- Bild einfügen/bearbeiten: Um Bilder einzufügen, den Cursor an die
-  gewünschte Stelle setzen und den Button anklicken. In einem
-  Popup-Fenster können Quelle, Breite oder Höhe und weitere
-  Informationen zu den Bildern eingegeben werden.
+- Blöcke: Absatz, Überschriften, Vorformatiert.
+- Schriftarten: Wählen Sie die gewünschte Schriftart aus.
+- Schriftgröße: Wählen Sie die gewünschte Schriftgröße aus.
+- Suchen und Ersetzen.
+- Bild einfügen/bearbeiten: Um ein Bild einzufügen, platzieren Sie den Cursor an der gewünschten
+  Stelle und klicken Sie auf diese Schaltfläche. Ein Popup-Dialog wird angezeigt, in dem Sie
+  Quelle, Breite oder Höhe sowie weitere Informationen zum Bild eingeben können.
 
-#### Zweite Reihe
+#### Erweitert: Zweite Zeile
 
-- Textfarbe oder Hintergrundfarbe wählen.
+- Textfarbe oder Hintergrundfarbe auswählen.
 - Vollbild.
 - Emoticons.
-- Medien einfügen/bearbeiten: Um Medien einzufügen, den Cursor an die
-  gewünschte Stelle setzen und den Button anklicken. In einem
-  Popup-Fenster können Typ, Datei oder URL und weitere Informationen zu
-  den Medien eingegeben werden.
-- 'Von links nach rechts' und 'Von rechts nach links': Die Buttons
-  ändern die Techtlaufrichtung, zum Beispiel für Sprachen, die von
-  rechts nach links gelesen werden.
+- Medium einfügen: Um ein Medium einzufügen, platzieren Sie den Cursor an der gewünschten
+  Stelle und klicken Sie auf diese Schaltfläche. Ein Popup-Dialog wird angezeigt, in dem Sie
+  Typ, Datei oder URL sowie weitere Informationen zum Medium eingeben können.
+- Richtung von links nach rechts oder Richtung von rechts nach links: Mit diesen Schaltflächen
+  können Sie die Textrichtung eingeben oder ändern, beispielsweise für Sprachen, die von rechts
+  nach links gelesen werden.
 - Ausschneiden, Kopieren, Einfügen.
-- Unsichtbare Zeichen anzeigen (zum Beispiel ein Absatzende).
+- Unsichtbare Zeichen anzeigen (z. B. Absatzenden).
 - Blöcke anzeigen.
-- Geschützes Leerzeichen.
-- Zitat.
+- Geschütztes Leerzeichen.
+- Blockzitat.
 - Vorlage einfügen.
 
-#### Dritte Reihe
+#### Erweitert: Dritte Zeile
 
-- Drucken des Beitragsinhaltes.
+- Den Beitragstext drucken.
 - Codebeispiel einfügen/bearbeiten.
 - Datum/Uhrzeit einfügen.
-- Formatierung entfernen.
+- Formatierung löschen.
 
 ### Barrierefreiheit
 
 TinyMCE ist mit Screenreadern wie
 <a href="https://www.freedomscientific.com/products/software/jaws/"
 rel="nofollow noreferrer noopener">JAWS</a> und
-<a href="https://www.nvaccess.org/" rel="nofollow noreferrer noopener">NVDA</a> kompatibel.
-Man kann ihn auch ohne Maus benutzen.
+<a href="https://www.nvaccess.org/"
+rel="nofollow noreferrer noopener">NVDA</a> kompatibel. Sie können
+es auch dann effektiv nutzen, wenn Sie keine Maus verwenden.
 
-|                                                        |                           |                           |
-|--------------------------------------------------------|---------------------------|---------------------------|
-| Aufgabe                                                | PC                        | macOS                     |
-| Fokus verschieben und zur Menüleiste springen          | Alt+F9                    | ⌥+F9                      |
-| Fokus verschieben und zur Symbolleiste springen        | Alt+F10                   | ⌥+F10                     |
-| Fokus verschieben und zum Elementpfad springen         | Alt+F11                   | ⌥+F11                     |
-| Menü/Submenü/Dialog schließen                          | Esc                       | esc                       |
-| In das Editor-Fenster zurückkehren                     | Esc                       | esc                       |
-| Navigation links/rechts durch Menü- und Werkzeugleiste | Tabulator und Pfeiltasten | Tabulator und Pfeiltasten |
+#### Tastenkürzel
 
-Tastaturkürzel
+| Aufgabe                                     | PC                     | macOS                  |
+|---------------------------------------------|------------------------|------------------------|
+| Fokus auf die Menüleiste setzen/zu ihr springen | Alt+F9                 | ⌥+F9                 |
+| Fokus auf die Symbolleiste setzen/zu ihr springen | Alt+F10                | ⌥+F10                |
+| Fokus auf den Elementpfad setzen/zu ihm springen | Alt+F11                | ⌥+F11                |
+| Menü/Untermenü/Dialog schließen                | Esc                    | esc                    |
+| Zum Inhaltsbereich des Editors zurückkehren        | Esc                    | esc                    |
+| In Menü/Symbolleiste nach links/rechts navigieren | Tab und Pfeiltasten | Tab und Pfeiltasten |
 
-Für weitere Informationen siehe:
+Weitere Informationen:
 
 - <a href="https://www.tiny.cloud/docs/advanced/accessibility/"
-  rel="nofollow noreferrer noopener">TinyMCE - Accessibility</a> (en)
-- Die verfügbaren
+  rel="nofollow noreferrer noopener">TinyMCE – Barrierefreiheit</a>
+- Eine Liste der verfügbaren
   <a href="https://www.tiny.cloud/docs/advanced/keyboard-shortcuts/"
-  rel="nofollow noreferrer noopener">Tastaturkürzel</a> (PC, Mac) für
-  den Beitragsinhalt (en).
+  rel="nofollow noreferrer noopener">Tastenkürzel</a> (PC, Mac)
+  innerhalb des Editorinhalts.
 
 ## CodeMirror
 
-Der Editor 'CodeMirror' ist für die einfache Eingabe von HTML-Code in
-einem Beitrag oder einer Beschreibung gedacht. CodeMirror unterstützt
-Syntaxhervorhebung und Autovervollständigung wie im Bildschirmfoto
-gezeigt.
+Der „Editor – CodeMirror“ wurde entwickelt, um die Eingabe von HTML-Code
+in einem Beitrag oder einer Beschreibung zu erleichtern. CodeMirror unterstützt Syntaxhervorhebung
+und automatische Vervollständigung, wie in diesem Screenshot dargestellt.
 
-<img
-src="https://docs.joomla.org/images/thumb/d/db/Help-4x-screenshot-editor-codemirror-example-de.png/800px-Help-4x-screenshot-editor-codemirror-example-de.png"
-decoding="async"
-srcset="https://docs.joomla.org/images/thumb/d/db/Help-4x-screenshot-editor-codemirror-example-de.png/1200px-Help-4x-screenshot-editor-codemirror-example-de.png 1.5x, https://docs.joomla.org/images/thumb/d/db/Help-4x-screenshot-editor-codemirror-example-de.png/1600px-Help-4x-screenshot-editor-codemirror-example-de.png 2x"
-data-file-width="1975" data-file-height="989" width="800" height="401"
-alt="screenshot editor codemirror example" />
+![CodeMirror-Bearbeitungsformular](../../../en/images/editors/editors/06-codemirror.png)
 
-- Buttons unterhalb des Editor-Fensters ermöglichen Links auf jeden
-  Eintrag der Seite.
-- CodeMirror bietet einige Vorteile des Editor 'Keiner', macht es aber
-  einigermaßen leichter, mit unbearbeitetem HTML-Code zu arbeiten.
-- Die Konfiguration erfolgt im Editor -
-  CodeMirror-Plugin.
+- Die unten im Bearbeitungsfenster angezeigten Schaltflächen ermöglichen den Zugriff auf die Verknüpfung mit beliebigen
+  Elementen der Website.
+- CodeMirror bietet einige der gleichen Vorteile wie der „Editor –
+  Keine“, erleichtert jedoch die Arbeit mit unformatiertem HTML-Code etwas.
+- Die Konfiguration wird im Plugin „Editor –
+  CodeMirror“
+  festgelegt.
 
-## Keiner
+## Keine
 
-Wenn für einen Benutzer 'Editor - Keiner' gewählt ist, wird ein
-einfacher Texteditor angezeigt. Er erlaubt, HTML in reiner
-unformatierter Weise einzugeben. Die Werkzeugleiste gibt die
-Möglichkeit, mit dem 'Vorschau' Button den HTML-Code so zu sehen, wie er
-später angezeigt werden soll.
+Wenn für einen Benutzer „Editor – Keine“ ausgewählt ist, wird ein einfacher Texteditor angezeigt. Damit können Sie unformatiertes HTML eingeben. Über die Symbolleistenschaltfläche „Vorschau“ können Sie eine Vorschau der Darstellung des HTML anzeigen.
 
-Die 'Editor - Keiner' Option kann hilfreich bei der Eingabe von
-'Boilerplate'- oder eigenen HTML-Code sein. Zum Beispiel beim Erstellen
-eines PayPal Links. TinyMCE zerlegt oder formatiert automatisch einiges
-HTML um, wenn die Datei gespeichert wird. Das kann der Grund dafür sein,
-warum komplexere HTML Eingaben nicht wie erwartet arbeiten.
+Beachten Sie, dass die Option „Keine“ nützlich sein kann, wenn Sie „Standardtext“ oder benutzerdefiniertes HTML eingeben, beispielsweise zum Erstellen eines PayPal-Links. TinyMCE formatiert HTML beim Speichern einer Datei automatisch neu und entfernt Teile davon. Dies kann dazu führen, dass komplexes HTML nicht ordnungsgemäß funktioniert.
 
-Wenn man dies benötigt, kann man temporär den Editor auf 'Keiner'
-umstellen und so den gewünschten Inhalt erstellen. Wenn man Inhalte in
-Zukunft ändern möchte, soll man mit der Änderung auf 'Keiner' vorsichtig
-sein. Ansonsten kann der selbst erstellte HTML Code verloren gehen, wenn
-man den Inhalt im TinyMCE öffnet und wieder speichert.
+Wenn dies geschieht, können Sie den Editor vorübergehend auf „Keine“ umstellen und den gewünschten Inhalt erstellen. Beachten Sie, dass Sie den Editor auf „Keine“ einstellen sollten, wenn Sie diesen Inhalt später bearbeiten möchten. Andernfalls können Sie Ihr benutzerdefiniertes HTML verlieren, wenn Sie den Inhalt mit TinyMCE öffnen und speichern.
 
-Das 'Editor - Keiner'-Plugin hat keine Konfiguration.
+Das Plugin „Editor – Keine“ verfügt über keine Konfiguration.
+
+*Übersetzt von openai.com*
