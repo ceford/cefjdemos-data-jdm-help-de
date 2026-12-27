@@ -54,6 +54,12 @@ Der linke Teil jedes Symbols führt zur Liste der Elemente. Der rechte Teil, das
 - **Globale Konfiguration**
   Die Seite der globalen Konfiguration enthält Parameter, die die gesamte Joomla-Website betreffen. Die Globale Konfiguration ist somit eine der wichtigsten Bereiche im Joomla-Backend. Hier können viele Optionen geändert werden, einschließlich, aber nicht beschränkt auf Zeitzone, Sprache, Serverkonfiguration, Sitzungseinstellungen und Meta-Daten.
 
+#### Benachrichtigungen-Panel
+
+Zeigt, ob etwas Ihre Aufmerksamkeit erfordert, zum Beispiel Updates, geänderte Overrides oder dringende Datenschutzanfragen. Grün bedeutet, dass alles in Ordnung ist. Orange oder Rot bedeutet, dass Sie nachsehen sollten: Wählen Sie die Benachrichtigung, um zur richtigen Seite zu gelangen.
+
+Die Benachrichtigung für Erweiterungen ist rot, wenn es Updates gibt. Ab Joomla 5.4.9 und 6.2 nennt sie auch jede Erweiterung, für die es ein Sicherheitsupdate gibt. Installieren Sie diese Updates zuerst.
+
 ## Tipps
 
 Zugriff von anderen Seiten: Wählen Sie das Joomla-Logo.
