@@ -31,6 +31,17 @@ Einige Elemente dieser Seite werden in separaten Hilfeartikeln behandelt:
 
 ![Erweiterungen aktualisieren Liste](../../../de/images/extensions/extensions-update/01-update-list.png)
 
+## Sicherheitsupdates
+
+Ab Joomla 5.4.9 und 6.2 zeigt eine Kennzeichnung unter dem Namen, dass ein Update ein Sicherheitsproblem behebt und wie schwerwiegend dieses Problem ist:
+
+- **Kritisch** oder **Hoch**: eine rote Kennzeichnung. Installieren Sie das Update so bald wie möglich.
+- **Mittel** oder **Gering**: eine orangefarbene Kennzeichnung.
+
+Die Kennzeichnung zeigt das schwerwiegendste Problem, das seit der von Ihnen installierten Version behoben wurde. Das kann ein Problem sein, das in einer früheren als der jetzt verfügbaren Version behoben wurde.
+
+Diese Angaben stammen vom Entwickler der Erweiterung. Auch ein Update ohne Kennzeichnung kann ein Sicherheitsproblem beheben.
+
 ## Tipps
 
 - Nur Erweiterungen, die das Joomla! Update-System unterstützen, werden auf diesem Bildschirm angezeigt. Wenn Sie Erweiterungen verwenden, die das Update-System nicht unterstützen oder Sie sich nicht sicher sind, konsultieren Sie die Website des Erweiterungsentwicklers.

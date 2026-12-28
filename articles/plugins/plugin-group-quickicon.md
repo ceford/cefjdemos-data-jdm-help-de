@@ -9,7 +9,7 @@
 
 ## Gruppenbeschreibung
 
-Schnellsymbole werden in Panels im Startseiten-Dashboard angezeigt, um einen einfachen visuellen Zugriff auf Joomla-Funktionen als Alternative zur Verwendung der Administrationsmenüs bereitzustellen. Einige der Schnellsymbole erhalten nach der ersten Anzeige zusätzliche Informationen. Die Plugins werden verwendet, um diese zusätzlichen Informationen abzurufen. Dies ist beispielsweise das Panel für Aktualisierungsprüfungen, das anzeigt, dass zwei Erweiterungsaktualisierungen verfügbar sind.
+Schnellsymbole werden in Panels im Startseiten-Dashboard angezeigt, um einen einfachen visuellen Zugriff auf Joomla-Funktionen als Alternative zur Verwendung der Administrationsmenüs bereitzustellen. Einige der Schnellsymbole erhalten nach der ersten Anzeige zusätzliche Informationen. Die Plugins werden verwendet, um diese zusätzlichen Informationen abzurufen. Dies ist beispielsweise das Benachrichtigungen-Panel, das anzeigt, dass drei Erweiterungsaktualisierungen verfügbar sind, davon zwei Sicherheitsupdates.
 
 ![Panel für Aktualisierungsprüfungen im Startseiten-Dashboard](../../../de/images/plugins/plugin-group-quickicon/01-notifications-module.png)
 
@@ -18,6 +18,8 @@ Wenn Sie das Laden oder Neuladen der Seite aufmerksam beobachten, sehen Sie, das
 ### Schnellsymbol – Benachrichtigung über Aktualisierungen von Joomla!-Erweiterungen
 
 Prüft auf Aktualisierungen Ihrer installierten Erweiterungen von Drittanbietern und benachrichtigt Sie, wenn Sie die Seite des Startseiten-Dashboards aufrufen.
+
+Ab Joomla 5.4.9 und 6.2 nennt die Benachrichtigung auch jede Erweiterung, für die es ein Sicherheitsupdate gibt.
 
 - **Gruppe** Die Gruppe dieses Plugins (dieser Wert wird mit der Gruppe verglichen, die in Modulen für Schnellsymbole zum Einfügen von Symbolen verwendet wird).
 
